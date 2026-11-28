@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "id": "receipt-17",
+      "person": "market-n",
+      "use": "setup-sheet",
+      "archive": "north-r1",
+      "reference": "desk-N-17"
+    },
+    {
+      "id": "receipt-18",
+      "person": "market-n",
+      "use": "warranty",
+      "archive": "north-r3",
+      "reference": "desk-N-18"
+    },
+    {
+      "id": "fix-18",
+      "revises": "receipt-18",
+      "person": "market-s",
+      "use": "warranty",
+      "effectiveAt": "2030-04-18T13:10:00Z"
+    }
+  ]
+}

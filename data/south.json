@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "id": "receipt-18",
+      "person": "market-s",
+      "use": "setup-sheet",
+      "archive": "south-r5",
+      "reference": "desk-S-18"
+    },
+    {
+      "id": "receipt-22",
+      "person": "market-n",
+      "use": "warranty",
+      "archive": "south-r7",
+      "reference": "desk-S-22"
+    }
+  ]
+}

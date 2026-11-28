@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "sms-0",
+      "challengeId": "counter-a-3",
+      "contactRef": "inbox-07",
+      "at": "2030-04-18T12:59:00Z"
+    },
+    {
+      "id": "sms-1",
+      "challengeId": "counter-b-1",
+      "contactRef": "inbox-07",
+      "at": "2030-04-18T13:01:00Z"
+    },
+    {
+      "id": "sms-2",
+      "challengeId": "counter-a-4",
+      "contactRef": "inbox-20",
+      "at": "2030-04-18T13:18:00Z"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "directory",
+    "actions": []
+  },
+  {
+    "id": "north",
+    "actions": []
+  },
+  {
+    "id": "south",
+    "actions": []
+  },
+  {
+    "id": "buyer-group",
+    "actions": []
+  },
+  {
+    "id": "verification",
+    "actions": []
+  },
+  {
+    "id": "session-observations",
+    "actions": []
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "id": "delegate-9",
+      "principal": "market-n",
+      "delegate": "market-x",
+      "source": "north",
+      "archive": "north-r1",
+      "until": "2030-04-18T14:00:00Z"
+    }
+  ]
+}

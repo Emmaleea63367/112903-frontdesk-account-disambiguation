@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "id": "cust-n",
+      "person": "market-n",
+      "contactRef": "inbox-07"
+    },
+    {
+      "id": "cust-s",
+      "person": "market-s",
+      "contactRef": "inbox-07"
+    },
+    {
+      "id": "cust-x",
+      "person": "market-x",
+      "contactRef": "inbox-12"
+    },
+    {
+      "id": "move-1",
+      "kind": "contact-change",
+      "person": "market-n",
+      "contactRef": "inbox-20",
+      "effectiveAt": "2030-04-18T13:14:00Z"
+    }
+  ]
+}

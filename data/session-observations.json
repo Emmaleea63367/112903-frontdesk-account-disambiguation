@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "id": "claim-owner-old",
+      "via": "counter-a",
+      "claimant": "market-n",
+      "basis": "owner",
+      "evidence": [
+        "north",
+        "receipt-17"
+      ],
+      "at": "2030-04-18T13:00:10Z"
+    },
+    {
+      "id": "claim-owner-current",
+      "via": "counter-b",
+      "claimant": "market-n",
+      "basis": "owner",
+      "evidence": [
+        "north",
+        "receipt-18"
+      ],
+      "at": "2030-04-18T13:04:11Z"
+    },
+    {
+      "id": "claim-delegate",
+      "via": "counter-a",
+      "claimant": "market-x",
+      "basis": "delegate",
+      "evidence": [
+        "buyer-group",
+        "delegate-9"
+      ],
+      "at": "2030-04-18T13:05:05Z"
+    }
+  ]
+}
